@@ -1,0 +1,6 @@
+{
+  "name": "URL Shortener",
+  "description": "A URL shortener web application using an in-memory hash table, supporting multiple concurrent users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
